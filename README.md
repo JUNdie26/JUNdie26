@@ -19,6 +19,16 @@
 
 ---
 
+## 🎖️ Experience
+
+### 대한민국 공군 정보보호병 (2026.09.28 ~ 복무 중)
+
+- Splunk 기반 SIEM 환경 구축 및 운용
+- SOAR 솔루션 사용
+- 다양한 네트워크 장비 실습 및 취급
+
+---
+
 ## 🔬 Research & Projects
 
 ### 실시간 통신 프로토콜 보안 (진행 중)
@@ -88,6 +98,7 @@ AI Programming 2026 팀 프로젝트, PM 및 실험 리드.
 
 - **Fuzzing**: AFL++ (persistent mode, ASAN 계측, 다중 인스턴스 병렬 실행, systemd 지속화)
 - **Analysis**: 프로토콜 파서 감사, 상태 기계 분석, 경계 검증 리뷰, Chrome 확장 프로그램 정적 분석
+- **Security Operations**: SIEM (Splunk), SOAR, 네트워크 장비
 - **Languages**: C, Python, TypeScript, PHP
 - **Systems**: Linux, autotools/Make 빌드 체인, Git
 
