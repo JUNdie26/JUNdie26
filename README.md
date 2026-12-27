@@ -114,3 +114,4 @@ AI Programming 2026 팀 프로젝트, PM 및 실험 리드.
 
 - 📧 [jhj00664@gmail.com](mailto:jhj00664@gmail.com)
 - 🧑‍💻 [github.com/JUNdie26](https://github.com/JUNdie26)
+- 🫠 [discord](jundie26)
